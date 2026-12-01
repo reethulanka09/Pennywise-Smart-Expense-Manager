@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+application-local.properties
+
+**/target/
+**/node_modules/
+**/dist/
+*.class
+*.log
+
+.idea/
+*.iml/
+.vscode/
+.DS_Store
+Thumbs.db
